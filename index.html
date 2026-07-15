@@ -129,6 +129,7 @@
   .cat-icon-box{background:var(--ink);height:120px;display:flex;align-items:center;justify-content:center;position:relative;}
   .cat-icon-box::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--steel-light),var(--ember));}
   .cat-icon-box svg{width:52px;height:52px;color:var(--silver);}
+  .cat-icon-box img{width:100%;height:100%;object-fit:cover;}
   .cat-body{padding:20px 22px 24px;flex:1;display:flex;flex-direction:column;}
   .cat-body .brandtag{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;color:var(--ember);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;}
   .cat-body h4{font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:8px;font-family:'Oswald',sans-serif;text-transform:none;letter-spacing:0;}
@@ -311,7 +312,7 @@
       <h2>Led by experience, built on relationships</h2>
     </div>
     <div class="founder-wrap">
-      <img class="founder-photo" src="assets/founder-raja.jpg" alt="S. Raja, Founder of Shantech Solutions">
+      <img class="founder-photo" src="founder-raja.jpeg" alt="S. Raja, Founder of Shantech Solutions">
       <div class="founder-copy">
         <span class="role">Founder, Shantech Solutions</span>
         <h3>S. Raja</h3>
@@ -413,46 +414,24 @@
     <div class="cat-grid">
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 12l4-2 4 2M8 16l4-2 4 2M8 20l4-2 4 2"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Moldino</span>
-          <h4>Carbide End Mills</h4>
-          <div class="spec">Solid carbide end mills across hard-milling, deep-milling and pencil-neck variants, with advanced coatings for hardened and general steels.</div>
-          <div class="why"><b>Why:</b> Coating and geometry matched to the steel grade, so the edge holds up longer between changes.</div>
-          <div class="where"><b>Used in:</b> Mold &amp; die, hardened-steel machining, general engineering.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12l6-8h4l6 8-6 8h-4l-6-8z"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Moldino</span>
-          <h4>Special Shape Tools</h4>
-          <div class="spec">Form and profile cutters built to non-standard geometries for specific part features.</div>
-          <div class="why"><b>Why:</b> Cuts a custom profile in one pass instead of multiple standard-tool operations.</div>
-          <div class="where"><b>Used in:</b> Mold &amp; die, custom component machining.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
         <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><circle cx="12" cy="12" r="2.4"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
-          <h4>Indexable Milling Tools &amp; Inserts</h4>
-          <div class="spec">Replaceable-insert face, shoulder and high-feed milling cutters, from 2 to multi-corner insert designs.</div>
-          <div class="why"><b>Why:</b> Rotate or replace the insert instead of the whole tool, lowering cost per part.</div>
-          <div class="where"><b>Used in:</b> Heavy engineering, high-volume roughing and finishing.</div>
+          <h4>TR4F Face Milling Cutter</h4>
+          <div class="spec">Indexable face mill with square-type inserts across multiple insert pockets, shell/arbor mounted.</div>
+          <div class="why"><b>Why:</b> Fast metal removal on flat faces with cost-efficient insert indexing instead of full tool replacement.</div>
+          <div class="where"><b>Used in:</b> Face milling of large flat surfaces, mold base machining, general engineering.</div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="7" y="4" width="10" height="6" rx="1"/><path d="M9 10v10M15 10v10M9 15h6"/></svg></div>
+        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 12l4-2 4 2M8 16l4-2 4 2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
-          <h4>Modular Mill &amp; Damped Arbor Systems</h4>
-          <div class="spec">Modular arbor and damped-arbor tooling systems that let one master holder carry different cutting heads.</div>
-          <div class="why"><b>Why:</b> Fewer holders to stock, and vibration-damped arbors keep long-overhang cuts stable.</div>
-          <div class="where"><b>Used in:</b> Deep-cavity mold work, extended-reach milling.</div>
+          <h4>ASPV High-Feed Milling Cutter</h4>
+          <div class="spec">Shank and shell-mount high-feed cutters with round-insert geometry, available in a range of diameters.</div>
+          <div class="why"><b>Why:</b> Round-insert geometry lowers radial cutting force, allowing higher feed rates without chatter.</div>
+          <div class="where"><b>Used in:</b> Roughing, pocket milling, high-efficiency machining.</div>
         </div>
       </div>
 
@@ -460,21 +439,10 @@
         <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5M9 14l3 1.5-3 1.5M15 14l-3 1.5 3 1.5"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
-          <h4>Drills</h4>
-          <div class="spec">Solid carbide drilling range covering standard and deep-hole geometries.</div>
-          <div class="why"><b>Why:</b> Accurate hole geometry with fast chip evacuation and reduced heat buildup.</div>
-          <div class="where"><b>Used in:</b> Automotive, precision engineering, general fabrication.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18M8 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3M14 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Moldino</span>
-          <h4>Threading &amp; Chamfering Tools</h4>
-          <div class="spec">Thread-cutting and chamfering tooling for finishing hole and edge features.</div>
-          <div class="why"><b>Why:</b> Consistent thread and edge quality, reducing rework and rejects.</div>
-          <div class="where"><b>Used in:</b> General engineering, precision component finishing.</div>
+          <h4>TD4N Indexable End Mill</h4>
+          <div class="spec">Shank-mounted indexable end mill range with replaceable insert heads, available in various diameters and lengths.</div>
+          <div class="why"><b>Why:</b> One holder covers roughing through finishing by swapping insert heads, cutting tool inventory.</div>
+          <div class="where"><b>Used in:</b> General milling, shoulder and pocket machining.</div>
         </div>
       </div>
 
@@ -482,21 +450,21 @@
         <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12l6-8h4l6 8-6 8h-4l-6-8z"/><circle cx="12" cy="12" r="2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
-          <h4>Turning Inserts</h4>
-          <div class="spec">Grade and geometry options for roughing through to finishing on lathes.</div>
-          <div class="why"><b>Why:</b> Matched insert grades reduce vibration and improve surface finish.</div>
-          <div class="where"><b>Used in:</b> Automotive shafts, general turning, precision components.</div>
+          <h4>ASM Adaptive Milling Cutter</h4>
+          <div class="spec">Indexable end mills (shank and shell mount) built for adaptive/trochoidal milling toolpaths.</div>
+          <div class="why"><b>Why:</b> Handles aggressive material removal at light radial engagement, extending tool life on tough cuts.</div>
+          <div class="where"><b>Used in:</b> Pocket roughing, mold cavity roughing, high-efficiency machining.</div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14"/><path d="M8 16l4-2 4 2M8 20l4-2 4 2"/></svg></div>
+        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
-          <h4>HSS End Mills</h4>
-          <div class="spec">High-speed-steel end mills for applications that don't call for solid carbide.</div>
-          <div class="why"><b>Why:</b> A cost-effective option for lower-volume or softer-material work.</div>
-          <div class="where"><b>Used in:</b> General workshop and maintenance machining.</div>
+          <h4>ASDF Face Milling Cutter</h4>
+          <div class="spec">Shell-mounted indexable face mills across small to large diameters, multiple insert pockets per cutter.</div>
+          <div class="why"><b>Why:</b> Quick insert indexing keeps large-area face milling productive with minimal downtime.</div>
+          <div class="where"><b>Used in:</b> Face milling of plates, large flat-surface machining, general engineering.</div>
         </div>
       </div>
 
@@ -504,21 +472,10 @@
         <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Guhring</span>
-          <h4>Drilling Tools</h4>
-          <div class="spec">Part of Guhring's 110,000-item standard range, made in Germany, spanning solid-carbide and HSS drills.</div>
-          <div class="why"><b>Why:</b> Manufacturer-backed stock availability plus documented cutting data for every tool.</div>
-          <div class="where"><b>Used in:</b> General engineering, automotive, precision component drilling.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 12l4-2 4 2M8 16l4-2 4 2"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Guhring</span>
-          <h4>Milling Tools</h4>
-          <div class="spec">Solid carbide milling cutters and indexable milling systems from Guhring's standard range.</div>
-          <div class="why"><b>Why:</b> Documented cutting-data tables for every tool, so parameters are set right the first time.</div>
-          <div class="where"><b>Used in:</b> General engineering, mold &amp; die, automotive.</div>
+          <h4>Series 5515 Solid Carbide Drills</h4>
+          <div class="spec">RT 100 U solid carbide drills, 5xD depth, facet point grind, nano-FIREX coating. In stock: 8.5mm, 10.3mm, 11mm, 12mm.</div>
+          <div class="why"><b>Why:</b> Coating and geometry extend edge life in steel, stainless and cast iron; drills to 5x diameter without pecking.</div>
+          <div class="where"><b>Used in:</b> Steel and stainless drilling, general engineering, automotive components.</div>
         </div>
       </div>
 
@@ -526,32 +483,10 @@
         <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18M8 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3M14 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Guhring</span>
-          <h4>Threading Tools</h4>
-          <div class="spec">Taps and thread mills for metric and standard thread forms.</div>
-          <div class="why"><b>Why:</b> Consistent thread tolerance, backed by Guhring's regrinding/recoating service to extend tool life.</div>
-          <div class="where"><b>Used in:</b> Mold &amp; die, precision engineering, general fabrication.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Guhring</span>
-          <h4>Reaming Tools</h4>
-          <div class="spec">Precision reamers for finishing pre-drilled holes to tight tolerance and fine surface finish.</div>
-          <div class="why"><b>Why:</b> Fewer rejected parts from out-of-tolerance bores.</div>
-          <div class="where"><b>Used in:</b> Precision engineering, medical and automotive components.</div>
-        </div>
-      </div>
-
-      <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg></div>
-        <div class="cat-body">
-          <span class="brandtag">Guhring</span>
-          <h4>Countersinking Tools</h4>
-          <div class="spec">Countersinking and chamfering tools for edge-break and fastener-seat finishing.</div>
-          <div class="why"><b>Why:</b> Clean, burr-free edges without a separate deburring step.</div>
-          <div class="where"><b>Used in:</b> General engineering, assembly-ready component finishing.</div>
+          <h4>GC100S Solid Carbide Taps</h4>
+          <div class="spec">Solid carbide, spiral-flute thread taps (series code 30330416) for internal thread cutting.</div>
+          <div class="why"><b>Why:</b> Spiral flute clears chips upward for cleaner threads and better tool life in blind holes.</div>
+          <div class="where"><b>Used in:</b> Threading operations in steel components, general engineering, precision assembly holes.</div>
         </div>
       </div>
 
@@ -582,7 +517,7 @@
         <div class="cat-body">
           <span class="brandtag">Master Fluid Solutions</span>
           <h4>TRIM&reg; Metalworking Fluids</h4>
-          <div class="spec">Full range from microemulsions to full synthetics (e.g. MicroSol&trade;, E-series, SC and C-series), covering general to aerospace-grade machining.</div>
+          <div class="spec">Cutting and coolant oil range from microemulsions to full synthetics (MicroSol&trade;, E-series, SC and C-series), covering general to aerospace-grade machining.</div>
           <div class="why"><b>Why:</b> Matched fluid chemistry cuts tool wear and extends sump life; several grades carry aerospace OEM approvals (Boeing, Airbus, Rolls-Royce).</div>
           <div class="where"><b>Used in:</b> Automotive, aerospace, general and precision machining.</div>
         </div>
