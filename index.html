@@ -130,12 +130,28 @@
   .cat-icon-box::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--steel-light),var(--ember));}
   .cat-icon-box svg{width:52px;height:52px;color:var(--silver);}
   .cat-icon-box img{width:100%;height:100%;object-fit:cover;}
+  .cat-icon-box{display:flex;align-items:center;justify-content:center;}
+  .cat-icon-box svg.fallback-icon{display:none;width:52px;height:52px;color:var(--silver);}
   .cat-body{padding:20px 22px 24px;flex:1;display:flex;flex-direction:column;}
   .cat-body .brandtag{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;color:var(--ember);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;}
   .cat-body h4{font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:8px;font-family:'Oswald',sans-serif;text-transform:none;letter-spacing:0;}
   .cat-body .spec{font-size:0.85rem;color:#586069;margin-bottom:10px;padding-bottom:10px;border-bottom:1px dashed var(--line);}
-  .cat-body .why, .cat-body .where{font-size:0.85rem;color:#3a3f45;margin-bottom:6px;}
-  .cat-body .why b, .cat-body .where b{color:var(--steel);font-weight:600;}
+  .cat-body .features{font-size:0.85rem;color:#3a3f45;}
+  .cat-body .features b{color:var(--steel);font-weight:600;}
+  .cat-body .features ul{margin:6px 0 0;padding-left:18px;}
+  .cat-body .features li{margin-bottom:5px;}
+  .cat-body .official-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:0.78rem;color:var(--ember);text-decoration:none;font-weight:500;}
+  .cat-body .official-link:hover{text-decoration:underline;}
+
+  /* ABOUT BRANDS */
+  .brands-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--line);border:1px solid var(--line);}
+  .brand-about-card{background:#fff;padding:34px;}
+  .brand-about-card h3{font-size:1.1rem;margin-bottom:6px;}
+  .brand-about-card .tagline{font-family:'IBM Plex Mono',monospace;font-size:0.72rem;color:var(--ember);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:14px;display:block;}
+  .brand-about-card p{color:#3a3f45;font-size:0.94rem;line-height:1.7;margin-bottom:14px;}
+  .brand-about-card a{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;color:var(--steel);text-decoration:none;font-weight:600;}
+  .brand-about-card a:hover{text-decoration:underline;}
+  @media (max-width:760px){.brands-grid{grid-template-columns:1fr;}}
   @media (max-width:860px){.cat-grid{grid-template-columns:1fr 1fr;}}
   @media (max-width:560px){.cat-grid{grid-template-columns:1fr;}}
 
@@ -158,6 +174,7 @@
     border:1px solid rgba(255,255,255,0.15);padding:26px 18px;text-align:center;
     color:#fff;font-family:'Oswald',sans-serif;letter-spacing:0.03em;font-size:1.05rem;
     transition:border-color .2s, background .2s;
+    text-decoration:none;display:block;cursor:pointer;
   }
   .brand-tile small{display:block;font-family:'IBM Plex Sans',sans-serif;font-size:0.68rem;color:var(--silver);text-transform:none;letter-spacing:0;margin-top:6px;font-weight:400;}
   .brand-tile:hover{border-color:var(--ember);background:rgba(226,118,44,0.08);}
@@ -351,10 +368,48 @@
   <div class="wrap">
     <div class="label">Our Brand Partners — Authorized Channel</div>
     <div class="brand-row">
-      <div class="brand-tile">MOLDINO<small>Carbide end mills &amp; indexable tools</small></div>
-      <div class="brand-tile">GUHRING<small>Precision drills, taps &amp; reamers</small></div>
-      <div class="brand-tile">MST<small>Toolholding &amp; machining accuracy</small></div>
-      <div class="brand-tile">MASTER FLUID SOLUTIONS<small>Metalworking &amp; cutting fluids</small></div>
+      <a href="https://www.moldino.com/en/" target="_blank" rel="noopener" class="brand-tile">MOLDINO<small>Carbide end mills &amp; indexable tools</small></a>
+      <a href="https://www.guhring.com/" target="_blank" rel="noopener" class="brand-tile">GUHRING<small>Precision drills, taps &amp; reamers</small></a>
+      <a href="https://www.mst-corp.co.jp/en/" target="_blank" rel="noopener" class="brand-tile">MST<small>Toolholding &amp; machining accuracy</small></a>
+      <a href="https://www.masterfluids.com/na/en-us/index.php" target="_blank" rel="noopener" class="brand-tile">MASTER FLUID SOLUTIONS<small>Metalworking &amp; cutting fluids</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="about-brands" style="background:#fff;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">About Our Brands</div>
+      <h2>Who we distribute for</h2>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-about-card">
+        <span class="tagline">Est. 1928 · Mitsubishi Materials Group · Japan</span>
+        <h3>Moldino</h3>
+        <p>Moldino Tool Engineering is a globally recognized cutting-tool manufacturer built around precision tooling for the die and mold industry. As part of the Mitsubishi Materials Group, it draws on group-wide research and manufacturing capability, supported by a worldwide network of sales offices, distributors and technical specialists serving automotive, aerospace, medical, electronics and precision engineering customers.</p>
+        <p>Its range spans milling cutters, end mills, drills, indexable tooling and high-precision systems built for high-speed, high-accuracy work — including machining hardened steels, stainless steels and aluminum alloys. Alongside its standard catalog, Moldino also engineers custom tooling for specific applications, continually investing in R&amp;D to improve tool life, surface finish and overall machining efficiency.</p>
+        <a href="https://www.moldino.com/en/" target="_blank" rel="noopener">Visit Official Site →</a>
+      </div>
+      <div class="brand-about-card">
+        <span class="tagline">100+ Years · Germany &amp; USA</span>
+        <h3>Guhring</h3>
+        <p>Guhring has been a cutting-tool manufacturer for over a century, running more than 70 production and service centers worldwide backed by a large team of trained technical specialists. Guhring Inc., established in the United States in 1978, is headquartered in Brookfield, Wisconsin, with an additional manufacturing facility in Novi, Michigan for faster regional support — plus dedicated tool-reconditioning centers at both sites that restore worn tools to original spec.</p>
+        <p>The company stocks more than 50,000 standard products, one of the broadest ranges in the industry, spanning drilling, milling, threading, reaming and countersinking tools. Beyond the catalog, Guhring's engineering team builds custom tooling to customer drawings in HSS, carbide or PCD — often combining several operations into a single tool to cut cycle times and overall machining cost.</p>
+        <a href="https://www.guhring.com/" target="_blank" rel="noopener">Visit Official Site →</a>
+      </div>
+      <div class="brand-about-card">
+        <span class="tagline">Est. 1937 · Japan</span>
+        <p>MST Corporation specializes in high-precision tool holding systems, built on decades of engineering focus on machining accuracy, productivity and reliability. Headquartered in Japan with rigorous quality control across manufacturing, MST's holders are used across automotive, aerospace, medical, mold &amp; die and general engineering work, wherever repeatable accuracy matters.</p>
+        <p>The range covers shrink-fit holders, hydraulic chucks, collet chucks, face mill holders, milling chucks, angle heads and precision accessories — engineered for high rigidity, strong clamping force, minimal runout and longer tool life. Backed by a global distributor and technical-support network, MST continues to develop holding technologies that cut setup time and lift overall production quality.</p>
+        <a href="https://www.mst-corp.co.jp/en/" target="_blank" rel="noopener">Visit Official Site →</a>
+      </div>
+      <div class="brand-about-card">
+        <span class="tagline">65+ Years · Global</span>
+        <h3>Master Fluid Solutions</h3>
+        <p>Master Fluid Solutions has spent more than 65 years developing high-performance metalworking fluids, with a global manufacturing and distribution network serving automotive, aerospace, medical, energy and general manufacturing customers. Its focus stays on machining performance, tool life and operator safety, backed by ongoing research and hands-on technical support.</p>
+        <p>The portfolio covers semi-synthetic, synthetic and soluble cutting fluids, grinding fluids, stamping lubricants, parts cleaners, corrosion inhibitors and specialty industrial fluids — engineered for stronger cooling and lubrication, better corrosion protection, longer sump life and safer handling on the shop floor, all without giving up environmental performance.</p>
+        <a href="https://www.masterfluids.com/na/en-us/index.php" target="_blank" rel="noopener">Visit Official Site →</a>
+      </div>
     </div>
   </div>
 </section>
@@ -407,108 +462,146 @@
 <section id="catalog" style="background:#fff;">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Product Catalog</div>
-      <h2>Every product, what it does, and where it's used</h2>
-      <p>Sourced from the official Moldino, Guhring and Master Fluid Solutions ranges — genuine products, matched to the right application.</p>
+      <div class="eyebrow">Products We Deal With</div>
+      <h2>Some of the products we work with</h2>
+      <p>A selection from the genuine Moldino, Guhring, MST and Master Fluid Solutions ranges — matched to the right application. As authorized distributors, we deal in every single product across these brands' full catalogs; get in touch for anything not listed here.</p>
     </div>
     <div class="cat-grid">
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+        <div class="cat-icon-box"><img src="tr4f.jpg" alt="Moldino TR4F Face Milling Cutter" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><circle cx="12" cy="12" r="2.4"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
           <h4>TR4F Face Milling Cutter</h4>
           <div class="spec">Indexable face mill with square-type inserts across multiple insert pockets, shell/arbor mounted.</div>
-          <div class="why"><b>Why:</b> Fast metal removal on flat faces with cost-efficient insert indexing instead of full tool replacement.</div>
-          <div class="where"><b>Used in:</b> Face milling of large flat surfaces, mold base machining, general engineering.</div>
+          <div class="features"><b>Features:</b><ul><li>Fast metal removal on flat faces with cost-efficient insert indexing instead of full tool replacement.</li><li>Face milling of large flat surfaces, mold base machining, general engineering.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 12l4-2 4 2M8 16l4-2 4 2"/></svg></div>
+        <div class="cat-icon-box"><img src="aspv.jpg" alt="Moldino ASPV High-Feed Milling Cutter" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 12l4-2 4 2M8 16l4-2 4 2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
           <h4>ASPV High-Feed Milling Cutter</h4>
           <div class="spec">Shank and shell-mount high-feed cutters with round-insert geometry, available in a range of diameters.</div>
-          <div class="why"><b>Why:</b> Round-insert geometry lowers radial cutting force, allowing higher feed rates without chatter.</div>
-          <div class="where"><b>Used in:</b> Roughing, pocket milling, high-efficiency machining.</div>
+          <div class="features"><b>Features:</b><ul><li>Round-insert geometry lowers radial cutting force, allowing higher feed rates without chatter.</li><li>Roughing, pocket milling, high-efficiency machining.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5M9 14l3 1.5-3 1.5M15 14l-3 1.5 3 1.5"/></svg></div>
+        <div class="cat-icon-box"><img src="td4n.jpg" alt="Moldino TD4N Indexable End Mill" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5M9 14l3 1.5-3 1.5M15 14l-3 1.5 3 1.5"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
           <h4>TD4N Indexable End Mill</h4>
           <div class="spec">Shank-mounted indexable end mill range with replaceable insert heads, available in various diameters and lengths.</div>
-          <div class="why"><b>Why:</b> One holder covers roughing through finishing by swapping insert heads, cutting tool inventory.</div>
-          <div class="where"><b>Used in:</b> General milling, shoulder and pocket machining.</div>
+          <div class="features"><b>Features:</b><ul><li>One holder covers roughing through finishing by swapping insert heads, cutting tool inventory.</li><li>General milling, shoulder and pocket machining.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12l6-8h4l6 8-6 8h-4l-6-8z"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <div class="cat-icon-box"><img src="asm.jpg" alt="Moldino ASM Adaptive Milling Cutter" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12l6-8h4l6 8-6 8h-4l-6-8z"/><circle cx="12" cy="12" r="2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
           <h4>ASM Adaptive Milling Cutter</h4>
           <div class="spec">Indexable end mills (shank and shell mount) built for adaptive/trochoidal milling toolpaths.</div>
-          <div class="why"><b>Why:</b> Handles aggressive material removal at light radial engagement, extending tool life on tough cuts.</div>
-          <div class="where"><b>Used in:</b> Pocket roughing, mold cavity roughing, high-efficiency machining.</div>
+          <div class="features"><b>Features:</b><ul><li>Handles aggressive material removal at light radial engagement, extending tool life on tough cuts.</li><li>Pocket roughing, mold cavity roughing, high-efficiency machining.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div>
+        <div class="cat-icon-box"><img src="asdf.jpg" alt="Moldino ASDF Face Milling Cutter" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Moldino</span>
           <h4>ASDF Face Milling Cutter</h4>
           <div class="spec">Shell-mounted indexable face mills across small to large diameters, multiple insert pockets per cutter.</div>
-          <div class="why"><b>Why:</b> Quick insert indexing keeps large-area face milling productive with minimal downtime.</div>
-          <div class="where"><b>Used in:</b> Face milling of plates, large flat-surface machining, general engineering.</div>
+          <div class="features"><b>Features:</b><ul><li>Quick insert indexing keeps large-area face milling productive with minimal downtime.</li><li>Face milling of plates, large flat-surface machining, general engineering.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5"/></svg></div>
+        <div class="cat-icon-box"><img src="ehhre-th3.jpg" alt="Moldino EHHRE-TH3 Radius End Mill" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v6M9 4.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5M12 8v14M8 16l4-2 4 2M8 20l4-2 4 2"/></svg></div>
+        <div class="cat-body">
+          <span class="brandtag">Moldino</span>
+          <h4>EHHRE-TH3 Radius End Mill</h4>
+          <div class="spec">Solid carbide radius end mill adapted from an indexable high-feed cutter design, diameters 1mm–12mm.</div>
+          <div class="features"><b>Features:</b><ul>
+            <li>High-feed cutting capability on hardened steel</li>
+            <li>Multi-flute design enables high-efficiency machining even in small precision mold cavities</li>
+            <li>Low-resistance radius edge geometry reduces cutting force</li>
+            <li>Peripheral relief geometry that helps dampen vibration</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon-box"><img src="ehhbe-th3.jpg" alt="Moldino EHHBE-TH3 Ball End Mill" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="7" r="4"/><path d="M12 11v10"/><path d="M8 21h8"/></svg></div>
+        <div class="cat-body">
+          <span class="brandtag">Moldino</span>
+          <h4>EHHBE-TH3 Ball End Mill</h4>
+          <div class="spec">4-flute solid carbide ball end mill with TH3 coating, developed for hardened-steel machining.</div>
+          <div class="features"><b>Features:</b><ul>
+            <li>4-flute design for highly efficient cutting</li>
+            <li>TH3 coating extends tool life even on hardened steels</li>
+            <li>Special tip edge shape improves cutting performance</li>
+            <li>Variable pitch geometry suppresses vibration despite the 4-flute design</li>
+            <li>Wide chip pocket improves chip evacuation for efficient side milling</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon-box"><img src="erdpe-ath.jpg" alt="Moldino ERDPE-ATH Free-Neck End Mill" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v8M10 10h4l1 3v9h-6v-9l1-3z"/></svg></div>
+        <div class="cat-body">
+          <span class="brandtag">Moldino</span>
+          <h4>ERDPE-ATH Free-Neck End Mill</h4>
+          <div class="spec">Free-neck (relieved shank) solid end mill built to reach deeper than standard end mills without interference.</div>
+          <div class="features"><b>Features:</b><ul>
+            <li>Free-neck design extends usable depth-of-cut beyond standard solid end mills</li>
+            <li>Supports deep milling of large die-cast molds, plastic molds and casting molds</li>
+            <li>Range of neck tapers and diameters to match tool clearance needs</li>
+            <li>Adjustable projection length suited to varying cavity depths</li>
+            <li>Ideal for fillet work and corrective finishing at the bottom and under-face of deep cavities</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon-box"><img src="guhring5515.jpg" alt="Guhring Series 5515 Solid Carbide Drills" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3l1.5 1.5-1.5 1.5-1.5-1.5L12 3zM12 6v13M9 9l3 1.5L9 12M15 9l-3 1.5 3 1.5"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Guhring</span>
           <h4>Series 5515 Solid Carbide Drills</h4>
           <div class="spec">RT 100 U solid carbide drills, 5xD depth, facet point grind, nano-FIREX coating. In stock: 8.5mm, 10.3mm, 11mm, 12mm.</div>
-          <div class="why"><b>Why:</b> Coating and geometry extend edge life in steel, stainless and cast iron; drills to 5x diameter without pecking.</div>
-          <div class="where"><b>Used in:</b> Steel and stainless drilling, general engineering, automotive components.</div>
+          <div class="features"><b>Features:</b><ul><li>Coating and geometry extend edge life in steel, stainless and cast iron; drills to 5x diameter without pecking.</li><li>Steel and stainless drilling, general engineering, automotive components.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18M8 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3M14 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3"/></svg></div>
+        <div class="cat-icon-box"><img src="guhringgc100s.jpg" alt="Guhring GC100S Solid Carbide Taps" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18M8 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3M14 6c0 1.5 2 1.5 2 3s-2 1.5-2 3 2 1.5 2 3-2 1.5-2 3"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">Guhring</span>
           <h4>GC100S Solid Carbide Taps</h4>
           <div class="spec">Solid carbide, spiral-flute thread taps (series code 30330416) for internal thread cutting.</div>
-          <div class="why"><b>Why:</b> Spiral flute clears chips upward for cleaner threads and better tool life in blind holes.</div>
-          <div class="where"><b>Used in:</b> Threading operations in steel components, general engineering, precision assembly holes.</div>
+          <div class="features"><b>Features:</b><ul><li>Spiral flute clears chips upward for cleaner threads and better tool life in blind holes.</li><li>Threading operations in steel components, general engineering, precision assembly holes.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="7" y="4" width="10" height="6" rx="1"/><path d="M9 10v10M15 10v10M9 15h6"/></svg></div>
+        <div class="cat-icon-box"><img src="mst-holder.jpg" alt="MST Slimline Shrink-Fit Tool Holders" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="7" y="4" width="10" height="6" rx="1"/><path d="M9 10v10M15 10v10M9 15h6"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">MST</span>
           <h4>Slimline Shrink-Fit Tool Holders</h4>
           <div class="spec">Shrink-fit holders from Japan's first tool-holder manufacturer (est. 1937), including the 2-piece modular and Mono Curve ranges.</div>
-          <div class="why"><b>Why:</b> Tight, concentric grip cuts runout and vibration, protecting both tool and finish.</div>
-          <div class="where"><b>Used in:</b> High-speed milling, 5-axis machining, precision engineering.</div>
+          <div class="features"><b>Features:</b><ul><li>Tight, concentric grip cuts runout and vibration, protecting both tool and finish.</li><li>High-speed milling, 5-axis machining, precision engineering.</li></ul></div>
         </div>
       </div>
 
       <div class="cat-card">
-        <div class="cat-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 4v16M18 4v16M6 12h12"/><circle cx="6" cy="4" r="2"/><circle cx="18" cy="20" r="2"/></svg></div>
+        <div class="cat-icon-box"><img src="mst-anglehead.jpg" alt="MST Angle Heads and Boring Holders" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg class="fallback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 4v16M18 4v16M6 12h12"/><circle cx="6" cy="4" r="2"/><circle cx="18" cy="20" r="2"/></svg></div>
         <div class="cat-body">
           <span class="brandtag">MST</span>
           <h4>Angle Heads &amp; Boring Holders</h4>
           <div class="spec">Angle heads and boring holders engineered for complex-angle and multi-tasking machine setups.</div>
-          <div class="why"><b>Why:</b> Extends what a single machine setup can reach, cutting repositioning time.</div>
-          <div class="where"><b>Used in:</b> Multi-axis machining centres, mold &amp; die work.</div>
+          <div class="features"><b>Features:</b><ul><li>Extends what a single machine setup can reach, cutting repositioning time.</li><li>Multi-axis machining centres, mold &amp; die work.</li></ul></div>
         </div>
       </div>
 
@@ -518,8 +611,7 @@
           <span class="brandtag">Master Fluid Solutions</span>
           <h4>TRIM&reg; Metalworking Fluids</h4>
           <div class="spec">Cutting and coolant oil range from microemulsions to full synthetics (MicroSol&trade;, E-series, SC and C-series), covering general to aerospace-grade machining.</div>
-          <div class="why"><b>Why:</b> Matched fluid chemistry cuts tool wear and extends sump life; several grades carry aerospace OEM approvals (Boeing, Airbus, Rolls-Royce).</div>
-          <div class="where"><b>Used in:</b> Automotive, aerospace, general and precision machining.</div>
+          <div class="features"><b>Features:</b><ul><li>Matched fluid chemistry cuts tool wear and extends sump life; several grades carry aerospace OEM approvals (Boeing, Airbus, Rolls-Royce).</li><li>Automotive, aerospace, general and precision machining.</li></ul></div>
         </div>
       </div>
 
@@ -529,8 +621,7 @@
           <span class="brandtag">Master Fluid Solutions</span>
           <h4>Master STAGES&trade; Cleaners</h4>
           <div class="spec">Parts-washing compounds and corrosion inhibitors for ultrasonic, immersion and spray-wash cleaning.</div>
-          <div class="why"><b>Why:</b> Removes oils and fluid residue while leaving a rust-inhibiting film, some grades certified biodegradable.</div>
-          <div class="where"><b>Used in:</b> Parts washing stations, machine tool sump maintenance.</div>
+          <div class="features"><b>Features:</b><ul><li>Removes oils and fluid residue while leaving a rust-inhibiting film, some grades certified biodegradable.</li><li>Parts washing stations, machine tool sump maintenance.</li></ul></div>
         </div>
       </div>
 
@@ -540,8 +631,7 @@
           <span class="brandtag">Master Fluid Solutions</span>
           <h4>XYBEX&reg; PurifierPlus&trade; &amp; ChipOut&trade;</h4>
           <div class="spec">PurifierPlus filters and ozone-disinfects coolant; ChipOut/ChipOut Plus removes chips, swarf and sludge from the sump.</div>
-          <div class="why"><b>Why:</b> Customers recycling fluid this way typically see a 40-80% cut in coolant purchases.</div>
-          <div class="where"><b>Used in:</b> CNC machining centres, high-volume coolant-fed operations.</div>
+          <div class="features"><b>Features:</b><ul><li>Customers recycling fluid this way typically see a 40-80% cut in coolant purchases.</li><li>CNC machining centres, high-volume coolant-fed operations.</li></ul></div>
         </div>
       </div>
 
