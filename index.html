@@ -175,7 +175,11 @@
     color:#fff;font-family:'Oswald',sans-serif;letter-spacing:0.03em;font-size:1.05rem;
     transition:border-color .2s, background .2s;
     text-decoration:none;display:block;cursor:pointer;
+    position:relative;overflow:hidden;min-height:150px;
   }
+  .brand-tile .brand-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;}
+  .brand-tile .tile-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(18,21,26,0.35), rgba(18,21,26,0.9));}
+  .brand-tile .tile-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;}
   .brand-tile small{display:block;font-family:'IBM Plex Sans',sans-serif;font-size:0.68rem;color:var(--silver);text-transform:none;letter-spacing:0;margin-top:6px;font-weight:400;}
   .brand-tile:hover{border-color:var(--ember);background:rgba(226,118,44,0.08);}
   @media (max-width:700px){.brand-row{grid-template-columns:repeat(2,1fr);}}
@@ -368,10 +372,26 @@
   <div class="wrap">
     <div class="label">Our Brand Partners — Authorized Channel</div>
     <div class="brand-row">
-      <a href="https://www.moldino.com/en/" target="_blank" rel="noopener" class="brand-tile">MOLDINO<small>Carbide end mills &amp; indexable tools</small></a>
-      <a href="https://www.guhring.com/" target="_blank" rel="noopener" class="brand-tile">GUHRING<small>Precision drills, taps &amp; reamers</small></a>
-      <a href="https://www.mst-corp.co.jp/en/" target="_blank" rel="noopener" class="brand-tile">MST<small>Toolholding &amp; machining accuracy</small></a>
-      <a href="https://www.masterfluids.com/na/en-us/index.php" target="_blank" rel="noopener" class="brand-tile">MASTER FLUID SOLUTIONS<small>Metalworking &amp; cutting fluids</small></a>
+      <a href="https://www.moldino.com/en/" target="_blank" rel="noopener" class="brand-tile">
+        <img class="brand-bg" src="moldino-logo.jpg" alt="" onerror="this.remove()">
+        <div class="tile-overlay"></div>
+        <div class="tile-content">MOLDINO<small>Carbide end mills &amp; indexable tools</small></div>
+      </a>
+      <a href="https://www.guhring.com/" target="_blank" rel="noopener" class="brand-tile">
+        <img class="brand-bg" src="guhring-logo.jpg" alt="" onerror="this.remove()">
+        <div class="tile-overlay"></div>
+        <div class="tile-content">GUHRING<small>Precision drills, taps &amp; reamers</small></div>
+      </a>
+      <a href="https://www.mst-corp.co.jp/en/" target="_blank" rel="noopener" class="brand-tile">
+        <img class="brand-bg" src="mst-logo.jpg" alt="" onerror="this.remove()">
+        <div class="tile-overlay"></div>
+        <div class="tile-content">MST<small>Toolholding &amp; machining accuracy</small></div>
+      </a>
+      <a href="https://www.masterfluids.com/na/en-us/index.php" target="_blank" rel="noopener" class="brand-tile">
+        <img class="brand-bg" src="masterfluid-logo.jpg" alt="" onerror="this.remove()">
+        <div class="tile-overlay"></div>
+        <div class="tile-content">MASTER FLUID SOLUTIONS<small>Metalworking &amp; cutting fluids</small></div>
+      </a>
     </div>
   </div>
 </section>
